@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GA4 Learning Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Course navigation">
+        <a class="brand" href="#overview" aria-label="GA4 Learning Studio home">
+          <span class="brand-mark">G</span>
+          <span>
+            <strong>GA4 Studio</strong>
+            <small>Analytics learning</small>
+          </span>
+        </a>
+
+        <nav class="nav-list">
+          <a href="#overview" class="active">Overview</a>
+          <a href="#path">Learning Path</a>
+          <a href="#practice">Practice Lab</a>
+          <a href="#quiz">Quiz</a>
+          <a href="#glossary">Glossary</a>
+        </nav>
+
+        <div class="profile-card">
+          <span class="profile-kicker">Progress</span>
+          <strong><span id="progressValue">42</span>% complete</strong>
+          <div class="progress-track" aria-hidden="true">
+            <span id="progressBar"></span>
+          </div>
+        </div>
+      </aside>
+
+      <main>
+        <section class="hero" id="overview">
+          <div class="hero-copy">
+            <p class="eyebrow">Beginner to confident operator</p>
+            <h1>Learn Google Analytics 4 by building the habits behind better reports.</h1>
+            <p>
+              A practical course for reading traffic, events, conversions, audiences, and campaign performance without drowning in menus.
+            </p>
+            <div class="hero-actions" aria-label="Primary actions">
+              <a class="button primary" href="#path">Start path</a>
+              <a class="button secondary" href="#practice">Open practice lab</a>
+            </div>
+          </div>
+
+          <div class="analytics-visual" aria-label="Analytics dashboard preview">
+            <div class="visual-toolbar">
+              <span></span>
+              <span></span>
+              <span></span>
+              <strong>Realtime overview</strong>
+            </div>
+            <div class="metric-grid">
+              <article>
+                <span>Users</span>
+                <strong>28.4K</strong>
+                <small>+18.2%</small>
+              </article>
+              <article>
+                <span>Events</span>
+                <strong>91.7K</strong>
+                <small>+11.5%</small>
+              </article>
+              <article>
+                <span>Conversions</span>
+                <strong>1,246</strong>
+                <small>+7.9%</small>
+              </article>
+            </div>
+            <div class="chart-card">
+              <div class="chart-bars" aria-hidden="true">
+                <span style="height: 42%"></span>
+                <span style="height: 62%"></span>
+                <span style="height: 48%"></span>
+                <span style="height: 78%"></span>
+                <span style="height: 54%"></span>
+                <span style="height: 88%"></span>
+                <span style="height: 70%"></span>
+                <span style="height: 94%"></span>
+              </div>
+            </div>
+            <div class="source-list">
+              <div><span class="dot blue"></span> Organic search <strong>41%</strong></div>
+              <div><span class="dot green"></span> Paid social <strong>26%</strong></div>
+              <div><span class="dot amber"></span> Direct <strong>18%</strong></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="stats-band" aria-label="Course highlights">
+          <article>
+            <strong>6</strong>
+            <span>Core lessons</span>
+          </article>
+          <article>
+            <strong>12</strong>
+            <span>Hands-on tasks</span>
+          </article>
+          <article>
+            <strong>35m</strong>
+            <span>First milestone</span>
+          </article>
+          <article>
+            <strong>GA4</strong>
+            <span>Current workflow</span>
+          </article>
+        </section>
+
+        <section class="section" id="path">
+          <div class="section-heading">
+            <p class="eyebrow">Learning path</p>
+            <h2>Move from setup to decisions.</h2>
+          </div>
+          <div class="lesson-grid" id="lessonGrid"></div>
+        </section>
+
+        <section class="section split" id="practice">
+          <div>
+            <p class="eyebrow">Practice lab</p>
+            <h2>Choose a business goal and see what to measure.</h2>
+            <p class="section-copy">
+              Good analytics starts with a question. Pick a goal and the lab maps it to GA4 reports, events, and a first action.
+            </p>
+            <div class="segment-control" role="tablist" aria-label="Business goal">
+              <button class="active" data-goal="acquisition" type="button">Acquire</button>
+              <button data-goal="engagement" type="button">Engage</button>
+              <button data-goal="revenue" type="button">Convert</button>
+            </div>
+          </div>
+          <article class="lab-panel" id="labPanel" aria-live="polite"></article>
+        </section>
+
+        <section class="section" id="quiz">
+          <div class="section-heading">
+            <p class="eyebrow">Quick check</p>
+            <h2>Test the decisions, not memorized menu names.</h2>
+          </div>
+          <div class="quiz-card">
+            <div id="quizQuestion"></div>
+            <div class="quiz-options" id="quizOptions"></div>
+            <div class="quiz-footer">
+              <span id="quizResult" aria-live="polite"></span>
+              <button class="button primary" id="nextQuestion" type="button">Next question</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="glossary">
+          <div class="section-heading">
+            <p class="eyebrow">Glossary</p>
+            <h2>Terms you will actually use.</h2>
+          </div>
+          <div class="glossary-grid">
+            <article>
+              <h3>Event</h3>
+              <p>A user interaction that GA4 records, such as page_view, scroll, sign_up, or purchase.</p>
+            </article>
+            <article>
+              <h3>Conversion</h3>
+              <p>An event marked as valuable because it reflects a business result.</p>
+            </article>
+            <article>
+              <h3>Dimension</h3>
+              <p>A descriptive attribute, such as source, device category, country, or page path.</p>
+            </article>
+            <article>
+              <h3>Metric</h3>
+              <p>A number that can be counted or calculated, such as users, sessions, or engagement rate.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
